@@ -1,0 +1,6 @@
+# 1_open_file.py
+
+file = open("sample.txt", "r")
+
+if file:
+    print("File Open")
